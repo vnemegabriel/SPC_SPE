@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "neural_operators_well_design_learning_pathway.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -191,6 +191,29 @@
   },
   "active": "056f95eca7000c9e",
   "lastOpenFiles": [
+    "neuraloperator/scripts/train_uqno_darcy.py",
+    "neuraloperator/scripts/train_poisson.py",
+    "neuraloperator/scripts/train_otno_carcfd.py",
+    "neuraloperator/scripts/train_navier_stokes.py",
+    "neuraloperator/scripts/train_mhd64.py",
+    "neuraloperator/scripts/train_gino_carcfd.py",
+    "neuraloperator/scripts/train_fnogno_carcfd.py",
+    "neuraloperator/scripts/train_darcy.py",
+    "neuraloperator/scripts/train_burgers_rno.py",
+    "neuraloperator/scripts/train_burgers_pino.py",
+    "neuraloperator/scripts/test_from_config.py",
+    "neuraloperator/examples/layers/einstein.jpg",
+    "neuraloperator/examples/data_gen/burgers2d.gif",
+    "neuraloperator/doc/source/_static/logos/neuraloperator_logo_long.png",
+    "neuraloperator/doc/source/_static/logos/neuraloperator_logo.png",
+    "neuraloperator/doc/source/_static/logos/nauraloperator_logo_square.png",
+    "neuraloperator/doc/source/_static/images/uai_16to241.jpg",
+    "neuraloperator/doc/source/_static/images/pdes_examples.jpg",
+    "neuraloperator/doc/source/_static/images/nik_kernel.jpg",
+    "neuraloperator/doc/source/_static/images/grids.jpg",
+    "neuraloperator/doc/source/_static/images/graph.jpg",
+    "neuraloperator/CONTRIBUTING.md",
+    "neuraloperator/CODE_OF_CONDUCT.md",
     "README.md",
     "neural_operators_well_design_learning_pathway.md"
   ]

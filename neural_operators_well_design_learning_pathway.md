@@ -60,13 +60,15 @@ flowchart TD
 ### Stage 1: Foundational Architectures — FNO & DeepONet (~3–4 hrs)
 - **Goal:** Understand how neural operators map functions to functions and why FNO (spectral/grid) and DeepONet (branch-trunk/coordinate) serve different geometries.
 - **Core Readings (`[Sourced]`):**
-  1. *Start here for visual intuition (15–20 min):* Karthik Vedula, *Fourier Neural Operators Visually Explained* — [karthikvedula.com](https://karthikvedula.com/) *(live in-browser Darcy Flow & Navier–Stokes FFT walkthrough; replaces Zongyi Li's 2020 blog whose images broke — original GIFs remain viewable via [Wayback Machine](https://web.archive.org/web/*/https://zongyi-li.github.io/blog/2020/fourier-pde/)).*
-  2. *Modern practical guide:* Duruisseaux, Kossaifi & Anandkumar (2025), *Fourier Neural Operators Explained: A Practical Perspective* — [arXiv:2512.01421](https://arxiv.org/abs/2512.01421) *(covers FNO, TFNO, PINO, practical pitfalls, and `neuraloperator` v2.0).*
-  3. Li et al. (2021), *Fourier Neural Operator for Parametric PDEs* — [arXiv:2010.08895](https://arxiv.org/abs/2010.08895)  
+  1. *Start here for visual intuition (15–20 min):* Karthik Vedula, *Fourier Neural Operators Visually Explained* — [karthikvedula.com](https://karthikvedula.com/) 
+  2. *Original blog*: https://web.archive.org/web/20201112024624/https://zongyi-li.github.io/blog/2020/fourier-pde/ 
+  3. *Results of Neural Operators*: https://zongyi-li.github.io/neural-operator/ 
+  4. *Modern practical guide:* Duruisseaux, Kossaifi & Anandkumar (2025), *Fourier Neural Operators Explained: A Practical Perspective* — [arXiv:2512.01421](https://arxiv.org/abs/2512.01421) *(covers FNO, TFNO, PINO, practical pitfalls, and `neuraloperator` v2.0).*
+  5. Li et al. (2021), *Fourier Neural Operator for Parametric PDEs* — [arXiv:2010.08895](https://arxiv.org/abs/2010.08895)  
      - *Read:* Sections 1–4, Figure 2. *Skip on first pass:* Theoretical appendix, turbulence details.
-  4. Lu et al. (2021), *Learning Nonlinear Operators via DeepONet* — [arXiv:1910.03193](https://arxiv.org/abs/1910.03193)  
+  6. Lu et al. (2021), *Learning Nonlinear Operators via DeepONet* — [arXiv:1910.03193](https://arxiv.org/abs/1910.03193)  
      - *Read:* Introduction, Branch/Trunk architecture figure, PDE benchmarks.
-  5. *(Optional theory reference)* Kovachki et al. (2023), *Neural Operator: Learning Maps Between Function Spaces* — [arXiv:2108.08481](https://arxiv.org/abs/2108.08481) *(skim Sections 1–2 only).*
+  7. *(Optional theory reference)* Kovachki et al. (2023), *Neural Operator: Learning Maps Between Function Spaces* — [arXiv:2108.08481](https://arxiv.org/abs/2108.08481) *(skim Sections 1–2 only).*
 - **Mastery Check:**
   - [ ] Explain why FNO achieves zero-shot super-resolution whereas a standard CNN does not.
   - [ ] Explain why DeepONet handles irregular wellbore/manifold boundaries more naturally than vanilla FNO.
